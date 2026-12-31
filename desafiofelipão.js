@@ -1,4 +1,4 @@
-let xp = 10001;
+let xp = 0;
 let nome = "Cavaleiro do Zodíaco";
 
 switch (true) {
